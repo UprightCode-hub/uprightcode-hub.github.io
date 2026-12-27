@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Page not found</title>
+<p>Page not found. <a href="/SeenDisJob/">Go to SeenDisJob</a></p>
+<script>
+  const match = location.pathname.match(/^\/seendisjob(\/.*)?$/i);
+  if (match && !location.pathname.startsWith('/SeenDisJob/')) {
+    location.replace('/SeenDisJob' + (match[1] || '/') + location.search + location.hash);
+  }
+</script>
