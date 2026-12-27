@@ -1,10 +1,16 @@
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="scale(0.046875)">
+<g fill="none" stroke="#607B96" stroke-width="32" stroke-linejoin="round">
+<path stroke-linecap="butt" d="M216.5 81H320.5A89.5 89.5 0 0 1 320.5 260H305"/>
+<path stroke-linecap="round" d="M205 81H190.5A89.5 89.5 0 0 0 190.5 260H311"/>
+<path stroke-linecap="round" d="M142 315H101V430.5H142"/>
+<path stroke-width="34" stroke-linecap="round" d="M250 326L199 372L250 418"/>
+<path stroke-width="34" stroke-linecap="round" d="M357 326L409 372L357 418"/>
+</g>
 <g fill="#607B96">
-<rect x="10.75" y="8" width="2.5" height="8" rx="1"/>
-<rect x="7" y="11" width="10" height="2.5" rx="1"/>
-<circle cx="12" cy="5" r="2.6"/>
-<circle cx="5" cy="12" r="2.6"/>
-<circle cx="19" cy="12" r="2.6"/>
-<circle cx="12" cy="19" r="2.6"/>
+<circle cx="216.5" cy="81" r="16"/>
+<circle cx="194.5" cy="170.5" r="18"/>
+<circle cx="318.5" cy="170.5" r="18"/>
+</g>
 </g>
 </svg>
