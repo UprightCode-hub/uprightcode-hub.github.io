@@ -1,0 +1,1 @@
+function e(e,t){return e===`email`?`mailto:${t}`:e===`phone`?`tel:${t.replace(/[\s().-]/g,``)}`:t}function t(e,t){return`mailto:${e}?${new URLSearchParams({subject:`Message from ${t.name}`,body:`${t.message}\n\n${t.name} <${t.email}>`}).toString().replace(/\+/g,`%20`)}`}export{t as n,e as t};

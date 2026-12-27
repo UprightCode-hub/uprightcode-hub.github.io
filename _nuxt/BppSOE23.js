@@ -1,0 +1,1 @@
+import{i as e}from"#entry";var t=e(`/icons/close.svg`),n=e(`/icons/arrow.svg`);export{t as n,n as t};
